@@ -21,6 +21,8 @@ library(knitr)
 ## Consideration of uncertainty due to small sample size
 
 ```{r}
+#| output: false
+
 (food_types = c("noodles","chips","sauces"))
 load("age.Rdata") #load age
 age 

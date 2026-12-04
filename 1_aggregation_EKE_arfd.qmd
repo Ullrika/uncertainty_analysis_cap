@@ -4,9 +4,6 @@ subtitle: "Capsaicin"
 author: Ullrika Sahlin and Kevin Wilson
 date: today
 format: gfm
-#format: html
-#  html:
-#    embed-resources: true
 warning: false
 message: false
 toc: true

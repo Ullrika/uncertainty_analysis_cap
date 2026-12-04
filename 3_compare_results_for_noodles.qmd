@@ -4,10 +4,6 @@ subtitle: "Toddlers and Noodles"
 author: Ullrika Sahlin and Kevin Wilson
 date: today
 format: gfm
-#format: docx
-#format: html
-#  html:
-#    embed-resources: true
 echo: false
 warning: false
 message: false

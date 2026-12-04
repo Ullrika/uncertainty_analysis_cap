@@ -4,9 +4,6 @@ subtitle: "Sampling-based calculation impact of small sample size on derivation 
 author: Ullrika Sahlin and Kevin Wilson
 date: today
 format: gfm
-#format: pdf
-#  html:
-#    embed-resources: true
 toc: true
 ---
 

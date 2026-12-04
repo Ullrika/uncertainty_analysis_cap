@@ -26,12 +26,6 @@ Ullrika Sahlin and Kevin Wilson
 
 ## Consideration of uncertainty due to small sample size
 
-    [1] "noodles" "chips"   "sauces" 
-
-    [1] "Adults"                      "Adolescents (14 - 18 years)"
-    [3] "Adolescents (10 - 14 years)" "Elderly"                    
-    [5] "Other children"              "Toddlers"                   
-
 # Portion sizes
 
 ## Noodles
@@ -62,14 +56,14 @@ Ullrika Sahlin and Kevin Wilson
 | noodles | Adolescents (14 - 18 years) |   286 | 2.1 | 2.5 | 2.9 |  4.3 |  4.8 |
 | noodles | Adults                      |   662 | 2.1 | 2.4 | 2.6 |  2.7 |  3.1 |
 | noodles | Elderly                     |   173 | 1.3 | 2.0 | 2.3 |  2.7 |  3.7 |
-| noodles | Other children              |   231 | 3.3 | 3.6 | 4.5 |  4.6 |  5.1 |
-| noodles | Toddlers                    |    30 | 3.5 | 7.4 | 8.7 |  9.1 |  9.1 |
+| noodles | Other children              |   231 | 3.4 | 3.7 | 4.5 |  4.6 |  5.1 |
+| noodles | Toddlers                    |    30 | 3.5 | 7.4 | 8.8 |  9.1 |  9.1 |
 | sauces  | Adolescents (10 - 14 years) |  2791 | 5.3 | 5.5 | 5.5 |  5.6 |  6.1 |
 | sauces  | Adolescents (14 - 18 years) |  3946 | 3.7 | 3.9 | 4.0 |  4.1 |  4.3 |
 | sauces  | Adults                      | 18252 | 3.1 | 3.2 | 3.2 |  3.3 |  3.3 |
 | sauces  | Elderly                     |  4594 | 2.6 | 2.7 | 2.8 |  2.9 |  2.9 |
 | sauces  | Other children              |  4897 | 6.8 | 7.1 | 7.3 |  7.5 |  7.8 |
-| sauces  | Toddlers                    |  1128 | 8.7 | 9.5 | 9.8 | 10.0 | 10.6 |
+| sauces  | Toddlers                    |  1128 | 8.6 | 9.5 | 9.8 | 10.0 | 10.6 |
 
 ## 99th percentile for portion size
 
@@ -82,7 +76,7 @@ Ullrika Sahlin and Kevin Wilson
 | chilli  | Adults                      |  1031 |  1.0 |  1.2 |  1.3 |  1.6 |  2.0 |
 | chilli  | Elderly                     |   238 |  0.5 |  0.7 |  0.7 |  0.8 |  0.8 |
 | chilli  | Other children              |    95 |  0.4 |  0.7 |  1.1 |  1.5 |  1.5 |
-| chilli  | Toddlers                    |    43 |  0.1 |  0.1 |  0.2 |  0.2 |  0.2 |
+| chilli  | Toddlers                    |    43 |  0.1 |  0.1 |  0.1 |  0.2 |  0.2 |
 | chips   | Adolescents (10 - 14 years) |  1454 |  4.0 |  4.4 |  4.6 |  4.8 |  5.8 |
 | chips   | Adolescents (14 - 18 years) |  1474 |  3.3 |  3.6 |  3.7 |  4.1 |  4.4 |
 | chips   | Adults                      |  4796 |  2.6 |  2.7 |  2.8 |  2.8 |  3.0 |
@@ -90,13 +84,13 @@ Ullrika Sahlin and Kevin Wilson
 | chips   | Other children              |  2699 |  5.8 |  6.3 |  6.7 |  6.8 |  7.1 |
 | chips   | Toddlers                    |   655 |  4.6 |  5.7 |  6.4 |  7.1 |  9.9 |
 | noodles | Adolescents (10 - 14 years) |   182 |  3.0 |  5.1 |  5.6 |  7.3 |  7.7 |
-| noodles | Adolescents (14 - 18 years) |   286 |  2.6 |  4.4 |  4.8 |  4.9 |  6.2 |
-| noodles | Adults                      |   662 |  2.7 |  3.2 |  3.5 |  3.8 |  4.2 |
+| noodles | Adolescents (14 - 18 years) |   286 |  2.6 |  4.4 |  4.7 |  4.9 |  6.2 |
+| noodles | Adults                      |   662 |  2.7 |  3.2 |  3.4 |  3.8 |  4.2 |
 | noodles | Elderly                     |   173 |  1.8 |  2.7 |  3.2 |  3.7 |  4.4 |
 | noodles | Other children              |   231 |  3.6 |  4.8 |  5.0 |  5.2 |  9.4 |
 | noodles | Toddlers                    |    30 |  3.5 |  8.2 |  9.0 |  9.1 |  9.1 |
 | sauces  | Adolescents (10 - 14 years) |  2791 |  6.5 |  7.1 |  7.3 |  7.4 |  7.9 |
-| sauces  | Adolescents (14 - 18 years) |  3946 |  4.7 |  5.1 |  5.2 |  5.4 |  5.8 |
+| sauces  | Adolescents (14 - 18 years) |  3946 |  4.8 |  5.1 |  5.2 |  5.4 |  5.8 |
 | sauces  | Adults                      | 18252 |  3.9 |  4.0 |  4.1 |  4.1 |  4.2 |
 | sauces  | Elderly                     |  4594 |  3.2 |  3.4 |  3.5 |  3.6 |  3.8 |
 | sauces  | Other children              |  4897 |  9.0 |  9.5 | 10.0 | 10.3 | 10.7 |
@@ -114,11 +108,11 @@ Ullrika Sahlin and Kevin Wilson
 | chips   | Elderly                     |   365 |    17.6 |   18.1 |  14.1 | 15.5 |
 | chips   | Other children              |  2699 |     5.7 |    5.9 |   4.4 |  4.5 |
 | chips   | Toddlers                    |   655 |     6.5 |    6.7 |   4.2 |  4.7 |
-| noodles | Adolescents (10 - 14 years) |   182 |     7.1 |    8.8 |   4.1 |  5.4 |
+| noodles | Adolescents (10 - 14 years) |   182 |     7.1 |    8.8 |   4.1 |  5.3 |
 | noodles | Adolescents (14 - 18 years) |   286 |     6.9 |   10.4 |   6.1 |  6.3 |
-| noodles | Adults                      |   662 |    10.9 |   11.6 |   7.9 |  8.6 |
+| noodles | Adults                      |   662 |    10.9 |   11.6 |   7.9 |  8.7 |
 | noodles | Elderly                     |   173 |    11.2 |   13.1 |   8.1 |  9.3 |
-| noodles | Other children              |   231 |     6.5 |    6.7 |   5.7 |  6.1 |
+| noodles | Other children              |   231 |     6.5 |    6.6 |   5.7 |  6.1 |
 | noodles | Toddlers                    |    30 |     3.3 |    3.4 |   3.3 |  3.3 |
 | sauces  | Adolescents (10 - 14 years) |  2791 |     5.3 |    5.4 |   4.0 |  4.1 |
 | sauces  | Adolescents (14 - 18 years) |  3946 |     7.3 |    7.5 |   5.6 |  5.7 |
@@ -149,8 +143,8 @@ Ullrika Sahlin and Kevin Wilson
 | noodles | Adolescents (14 - 18 years) |   286 |     5.8 |    8.7 |   5.1 |  5.3 |
 | noodles | Adults                      |   662 |     9.1 |    9.6 |   6.6 |  7.2 |
 | noodles | Elderly                     |   173 |     9.4 |   10.9 |   6.8 |  7.8 |
-| noodles | Other children              |   231 |     5.4 |    5.6 |   4.8 |  5.0 |
-| noodles | Toddlers                    |    30 |     2.7 |    2.9 |   2.7 |  2.8 |
+| noodles | Other children              |   231 |     5.4 |    5.5 |   4.8 |  5.0 |
+| noodles | Toddlers                    |    30 |     2.7 |    2.8 |   2.7 |  2.8 |
 | sauces  | Adolescents (10 - 14 years) |  2791 |     4.4 |    4.5 |   3.4 |  3.4 |
 | sauces  | Adolescents (14 - 18 years) |  3946 |     6.1 |    6.2 |   4.7 |  4.8 |
 | sauces  | Adults                      | 18252 |     7.7 |    7.7 |   6.1 |  6.1 |
