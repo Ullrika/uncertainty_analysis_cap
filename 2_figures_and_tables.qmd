@@ -1,0 +1,156 @@
+---
+title: "Uncertainty analysis: Exposure"
+subtitle: "Figures and Tables"
+author: Ullrika Sahlin and Kevin Wilson
+date: today
+format: gfm
+#format: html
+#format: docx
+echo: false
+warning: false
+message: false
+toc: true
+---
+
+
+```{r}
+library(dplyr)
+library(knitr)
+```
+
+## Consideration of uncertainty due to small sample size
+
+```{r}
+(food_types = c("noodles","chips","sauces"))
+load("age.Rdata") #load age
+age 
+```
+
+
+# Portion sizes
+
+## Noodles 
+
+```{r}
+fi = 1
+for(ai in age){
+ filename=paste0("img/portion_size_2_",food_types[fi],"_",ai,".png")
+knitr::include_graphics(path = filename)
+}
+```
+
+## Chips 
+
+```{r}
+fi = 2
+for(ai in age){
+ filename=paste0("img/portion_size_2_",food_types[fi],"_",ai,".png")
+knitr::include_graphics(path = filename)
+}
+```
+
+## Sauces
+
+```{r}
+fi = 3
+for(ai in age){
+ filename=paste0("img/portion_size_2_",food_types[fi],"_",ai,".png")
+knitr::include_graphics(path = filename)
+}
+```
+
+## 97.5th percentile for portion size
+
+```{r}
+filename="img/prop_2_975.png"
+knitr::include_graphics(path = filename)
+```
+
+```{r}
+rr <- read.csv(file="output/df_q_port_2_975.csv")
+rr[,-1] %>%
+#  select(!X) %>%
+kable(digits = 1)
+```
+
+
+## 99th percentile for portion size
+
+```{r}
+filename="img/prop_2_99.png"
+knitr::include_graphics(path = filename)
+```
+
+```{r}
+rr <- read.csv(file="output/df_q_port_2_99.csv")
+rr[,-1] %>%
+#  select(!X) %>%
+kable(digits = 1)
+```
+
+# Concentration 
+
+## Acute RfD 0.03 
+
+```{r}
+aRfD = 0.03
+rr <- read.csv(file=paste0("output/df_q_conc_2_975_",aRfD,".csv"))
+r1 <- rr[,c(2,3,4,6,7)] 
+
+rr <- read.csv(file=paste0("output/df_q_conc_2_99_",aRfD,".csv")) 
+
+r2 <- rr[,c(2,3,4,6,7)] 
+
+mergedrr <- cbind(r1, r2[,c(4,5)]) 
+colnames(mergedrr) <- c(colnames(r1[1:3]),c("Q1 97.5","M 97.5","Q1 99","M 99"))
+mergedrr%>%
+  filter(food != "chilli")  %>%
+kable(digits = 1)
+```
+
+
+### Concentration based on 97.5th percentile
+
+```{r}
+filename=paste0("img/conc_2_975_",aRfD,".png")
+knitr::include_graphics(path = filename)
+```
+
+### Concentration based on 99th percentile
+
+```{r}
+filename=paste0("img/conc_2_99_",aRfD,".png")
+knitr::include_graphics(path = filename)
+```
+
+## Acute RfD 0.025 
+
+```{r}
+aRfD = 0.025
+rr <- read.csv(file=paste0("output/df_q_conc_2_975_",aRfD,".csv"))
+r1 <- rr[,c(2,3,4,6,7)] 
+
+rr <- read.csv(file=paste0("output/df_q_conc_2_99_",aRfD,".csv")) 
+
+r2 <- rr[,c(2,3,4,6,7)] 
+
+mergedrr <- cbind(r1, r2[,c(4,5)]) 
+colnames(mergedrr) <- c(colnames(r1[1:3]),c("Q1 97.5","M 97.5","Q1 99","M 99"))
+mergedrr%>%
+  filter(food != "chilli")  %>%
+kable(digits = 1)
+```
+
+### Concentration based on 97.5th percentile
+
+```{r}
+filename=paste0("img/conc_2_975_",aRfD,".png")
+knitr::include_graphics(path = filename)
+```
+
+### Concentration based on 99th percentile
+
+```{r}
+filename=paste0("img/conc_2_99_",aRfD,".png")
+knitr::include_graphics(path = filename)
+```
