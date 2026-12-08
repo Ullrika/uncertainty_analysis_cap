@@ -16,6 +16,7 @@ toc: true
 ```{r}
 library(dplyr)
 library(knitr)
+library(writexl)
 ```
 
 ## Consideration of uncertainty due to small sample size
@@ -108,6 +109,7 @@ colnames(mergedrr) <- c(colnames(r1[1:3]),c("Q1 97.5","M 97.5","Q1 99","M 99"))
 mergedrr%>%
   filter(food != "chilli")  %>%
 kable(digits = 1)
+write_xlsx(mergedrr,paste0("output/conc_",aRfD,".xlsx"))
 ```
 
 
@@ -141,6 +143,8 @@ colnames(mergedrr) <- c(colnames(r1[1:3]),c("Q1 97.5","M 97.5","Q1 99","M 99"))
 mergedrr%>%
   filter(food != "chilli")  %>%
 kable(digits = 1)
+
+write_xlsx(mergedrr,paste0("output/conc_",aRfD,".xlsx"))
 ```
 
 ### Concentration based on 97.5th percentile

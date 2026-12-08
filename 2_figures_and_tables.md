@@ -1,6 +1,6 @@
 # Uncertainty analysis: Exposure
 Ullrika Sahlin and Kevin Wilson
-2026-12-04
+2026-12-08
 
 - [Consideration of uncertainty due to small sample
   size](#consideration-of-uncertainty-due-to-small-sample-size)
