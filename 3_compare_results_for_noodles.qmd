@@ -52,7 +52,7 @@ df_q_conc <- df_q_conc_975 %>%
   mutate(age = factor(age, levels=ageorder))
 df_q_conc$place = 40
 df_q_conc$place[df_q_conc$q99>40] = 5
-#df_selp$age <- factor(x=df_selp$age,levels=age[c(7,5,3,2,1,4,6)],ordered=TRUE)
+
 
 p4 <- df_selp %>% filter(food=="noodles") %>%
   ggplot(aes(y=age,x=x)) +
@@ -129,7 +129,7 @@ df_q_conc <- df_q_conc_99 %>%
   mutate(age = factor(age, levels=ageorder))
 df_q_conc$place = 40
 df_q_conc$place[df_q_conc$q99>40] = 5
-#df_selp$age <- factor(x=df_selp$age,levels=age[c(7,5,3,2,1,4,6)],ordered=TRUE)
+
 
 p4 <- df_selp %>% filter(food=="noodles") %>%
   ggplot(aes(y=age,x=x)) +

@@ -37,10 +37,6 @@ The quantity of interest is a high concentration of CAP at eating occasions acro
 
 $aRfD \text{ mg/kg bw}$ is the acute reference dose that is the result of the hazard characterisation
 
-
-
-$bw_{age} \text{ kg}$ is the body weight 
-
 $X_{age} \text{ g/kg bw}$ is a random variable expressing portion sizes in terms of g/kg bw for the age class
 
 $xp_{age} \text{ g food}$ is the p-th percentile of portion sizes for the age class $X_{age}$
@@ -52,7 +48,9 @@ $$c^{p}_{age} \left( \frac{\text{mg}}{\text{kg food}}\right)  = \frac{aRfD}{x^p_
 
 The quantity of interest is $c^p_{age}$ (the CAP concentration derived for the pth percentile of portion sizes) for two choices of p, 97.5% and 99% of portion sizes. 
 
-The assessment of the concentration, depends on the portion size. For each combination of age group and food type, the WG derived highest percentiles that can be reliably estimated when applying the following minimum number of eating occasions for each percentile: 
+The assessment of the concentration is derived from a high percentile of portion size. 
+
+In the assessment, and for each combination of age group and food type, the WG derive highest percentiles that can be reliably estimated when applying the following minimum number of eating occasions for each percentile: 
  
 - 5 eating occasions for the P50
 
@@ -66,7 +64,7 @@ The assessment of the concentration, depends on the portion size. For each combi
 
 - 299 eating occasions for P99 
 
-This approach result in different percentiles, where portion size is given a lower value (less conservative) if sample size is small (more uncertain).  
+This approach result in different percentiles when sample sizes vary between groups. Also the perenctile for portion size is given a lower value (less conservative) if sample size is small (more uncertain), whereas more uncertain should result in a more conservative value. This was taken as a justification for using the same percentiles across groups of the sampling-based approach.
 
 ## Sampling-based derivation of uncertainty in a high percentile for portion size
 
@@ -102,10 +100,9 @@ For each age group and food type, sample from data on portion sizes with replace
 For each empirical distribution, derive the 95th, 97.5th and 99th percentiles
 
 For each percentile, the 10 000 samples are considered to be a sample representing uncertainty in the estimate of the percentile. 
+Summarise uncertainty in each percentile of portion sizes, using a median or 90% quantile. 
 
-Summarise uncertainty in each percentile, using a median or 90% quantile. 
-
-For visualisation, we generate plots showing histogram for raw data, the sampling-based 2 dimensional distribution, and uncertainty in selected percentiles
+For visualisation, we generate plots showing histogram for raw data, the sampling-based 2 dimensional distribution, and uncertainty in selected percentiles for portion sizes.
 
 ```{r}
 ## code to generate plots showing histogram, sampling-based 2 dimensional distribution and uncertainty in selection of percentiles
@@ -333,8 +330,6 @@ df_q_port <- df_q_port_975 %>%
 df_q_conc <- df_q_conc_975 %>%
   mutate(age = factor(age, levels=ageorder))
 df_q_conc$place = 40
-#df_q_conc$place[df_q_conc$q99>40] = 5
-#df_selp$age <- factor(x=df_selp$age,levels=age[c(7,5,3,2,1,4,6)],ordered=TRUE)
 
 p4 <- df_selp %>% filter(food!="chilli") %>%
   ggplot(aes(y=food,x=x)) +
@@ -391,7 +386,7 @@ df_q_conc <- df_q_conc_99 %>%
   mutate(age = factor(age, levels=ageorder))
 df_q_conc$place = 40
 df_q_conc$place[df_q_conc$q99>40] = 5
-#df_selp$age <- factor(x=df_selp$age,levels=age[c(7,5,3,2,1,4,6)],ordered=TRUE)
+
 
 p4 <- df_selp %>% filter(food!="chilli") %>%
   ggplot(aes(y=food,x=x)) +
@@ -514,7 +509,7 @@ df_q_conc <- df_q_conc_975 %>%
   mutate(age = factor(age, levels=ageorder))
 df_q_conc$place = 40
 df_q_conc$place[df_q_conc$q99>40] = 5
-#df_selp$age <- factor(x=df_selp$age,levels=age[c(7,5,3,2,1,4,6)],ordered=TRUE)
+
 
 p5 <- df_selp %>% filter(food!="chilli") %>%
 ggplot(aes(y=food,x=conc)) +
@@ -552,7 +547,7 @@ df_q_conc <- df_q_conc_99 %>%
   mutate(age = factor(age, levels=ageorder))
 df_q_conc$place = 40
 df_q_conc$place[df_q_conc$q99>40] = 5
-#df_selp$age <- factor(x=df_selp$age,levels=age[c(7,5,3,2,1,4,6)],ordered=TRUE)
+
 
 p5 <- df_selp %>% filter(food!="chilli") %>%
 ggplot(aes(y=food,x=conc)) +
